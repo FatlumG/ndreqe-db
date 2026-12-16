@@ -1,0 +1,164 @@
+% Messaging Application - Faza 1
+% Fakte
+
+% Perdoruesi(UID, Emri, Mbiemri, Username, Email, Data_Regjistrimit, Qyteti, Statusi)
+perdoruesi(1, 'Ana', 'Krasniqi', 'ana', 'ana.krasniqi@email.com', '2026-01-05', 'Prishtina', 'aktiv').
+perdoruesi(2, 'Arber', 'Berisha', 'arberb', 'arber.berisha@email.com', '2026-01-12', 'Prishtina', 'aktiv').
+perdoruesi(3, 'Blerina', 'Gashi', 'blerina', 'blerina.gashi@email.com', '2026-02-03', 'Prizren', 'aktiv').
+perdoruesi(4, 'Dardan', 'Hoxha', 'dardan', 'dardan.hoxha@email.com', '2026-02-20', 'Peja', 'aktiv').
+perdoruesi(5, 'Elona', 'Morina', 'elona', 'elona.morina@email.com', '2026-03-08', 'Prishtina', 'aktiv').
+perdoruesi(6, 'Fisnik', 'Shala', 'fisnik', 'fisnik.shala@email.com', '2026-03-15', 'Gjakova', 'aktiv').
+perdoruesi(7, 'Genta', 'Kelmendi', 'genta', 'genta.kelmendi@email.com', '2026-04-01', 'Ferizaj', 'aktiv').
+perdoruesi(8, 'Ilir', 'Bytyqi', 'ilir', 'ilir.bytyqi@email.com', '2026-04-18', 'Gjilan', 'aktiv').
+perdoruesi(9, 'Jeta', 'Rama', 'jeta', 'jeta.rama@email.com', '2026-05-02', 'Mitrovica', 'aktiv').
+perdoruesi(10, 'Kreshnik', 'Zeka', 'kreshnik', 'kreshnik.zeka@email.com', '2026-05-20', 'Prishtina', 'aktiv').
+perdoruesi(11, 'Liridona', 'Avdiu', 'liridona', 'liridona.avdiu@email.com', '2026-06-10', 'Peja', 'joaktiv').
+perdoruesi(12, 'Mentor', 'Hasani', 'mentor', 'mentor.hasani@email.com', '2026-06-25', 'Prizren', 'aktiv').
+
+% Biseda(CID, Titulli, Lloji, Data_Krijimit, UID_Krijuesi)
+biseda(1, 'Projekti DB', 'grup', '2026-09-01', 1).
+biseda(2, 'Ekipi Web', 'grup', '2026-09-05', 3).
+biseda(3, 'Futbolli te Shtunen', 'grup', '2026-09-10', 4).
+biseda(4, 'Familja', 'grup', '2026-09-12', 6).
+biseda(5, 'Ana - Arber', 'private', '2026-09-15', 1).
+biseda(6, 'Blerina - Dardan', 'private', '2026-09-18', 3).
+biseda(7, 'Elona - Fisnik', 'private', '2026-09-20', 5).
+biseda(8, 'Genta - Ilir', 'private', '2026-09-22', 7).
+biseda(9, 'Mesimi Matematike', 'grup', '2026-09-25', 9).
+biseda(10, 'Kreshnik - Mentor', 'private', '2026-09-28', 10).
+
+% Anetari_Bisedes(CID, UID, Roli, Data_Bashkimit, Statusi_Njoftimeve)
+anetari_bisedes(1, 1, 'admin', '2026-09-01', 'aktiv').
+anetari_bisedes(1, 2, 'anetar', '2026-09-01', 'aktiv').
+anetari_bisedes(1, 3, 'anetar', '2026-09-02', 'aktiv').
+anetari_bisedes(1, 5, 'anetar', '2026-09-02', 'heshtur').
+anetari_bisedes(1, 7, 'anetar', '2026-09-03', 'aktiv').
+anetari_bisedes(2, 3, 'admin', '2026-09-05', 'aktiv').
+anetari_bisedes(2, 1, 'anetar', '2026-09-05', 'aktiv').
+anetari_bisedes(2, 4, 'anetar', '2026-09-06', 'aktiv').
+anetari_bisedes(2, 8, 'anetar', '2026-09-06', 'heshtur').
+anetari_bisedes(3, 4, 'admin', '2026-09-10', 'aktiv').
+anetari_bisedes(3, 6, 'anetar', '2026-09-10', 'aktiv').
+anetari_bisedes(3, 10, 'anetar', '2026-09-11', 'aktiv').
+anetari_bisedes(3, 12, 'anetar', '2026-09-11', 'aktiv').
+anetari_bisedes(4, 6, 'admin', '2026-09-12', 'aktiv').
+anetari_bisedes(4, 7, 'anetar', '2026-09-12', 'aktiv').
+anetari_bisedes(4, 9, 'anetar', '2026-09-13', 'heshtur').
+anetari_bisedes(5, 1, 'anetar', '2026-09-15', 'aktiv').
+anetari_bisedes(5, 2, 'anetar', '2026-09-15', 'aktiv').
+anetari_bisedes(6, 3, 'anetar', '2026-09-18', 'aktiv').
+anetari_bisedes(6, 4, 'anetar', '2026-09-18', 'aktiv').
+anetari_bisedes(7, 5, 'anetar', '2026-09-20', 'aktiv').
+anetari_bisedes(7, 6, 'anetar', '2026-09-20', 'aktiv').
+anetari_bisedes(8, 7, 'anetar', '2026-09-22', 'aktiv').
+anetari_bisedes(8, 8, 'anetar', '2026-09-22', 'aktiv').
+anetari_bisedes(9, 9, 'admin', '2026-09-25', 'aktiv').
+anetari_bisedes(9, 10, 'anetar', '2026-09-25', 'aktiv').
+anetari_bisedes(9, 11, 'anetar', '2026-09-26', 'heshtur').
+anetari_bisedes(9, 1, 'anetar', '2026-09-26', 'aktiv').
+anetari_bisedes(10, 10, 'anetar', '2026-09-28', 'aktiv').
+anetari_bisedes(10, 12, 'anetar', '2026-09-28', 'aktiv').
+
+% Mesazhi(MID, CID, UID_Derguesi, Permbajtja, Koha_Dergimit, Lloji, Statusi)
+mesazhi(1, 1, 1, 'Pershendetje, sot fillojme me skemen', '2026-11-01 10:00', 'tekst', 'lexuar').
+mesazhi(2, 1, 2, 'Une marr tabelat Perdoruesi dhe Biseda', '2026-11-01 10:05', 'tekst', 'lexuar').
+mesazhi(3, 1, 3, 'Po e dergoj diagramin', '2026-11-01 10:10', 'imazh', 'lexuar').
+mesazhi(4, 1, 5, 'Ok, une e bej algjebren', '2026-11-01 10:20', 'tekst', 'lexuar').
+mesazhi(5, 2, 1, 'Dizajni i faqes eshte gati', '2026-11-02 14:00', 'tekst', 'lexuar').
+mesazhi(6, 2, 3, 'Shiko dokumentin', '2026-11-02 14:15', 'dokument', 'lexuar').
+mesazhi(7, 2, 4, 'Super!', '2026-11-02 14:30', 'tekst', 'derguar').
+mesazhi(8, 3, 4, 'Ndeshja ne ora 10', '2026-11-05 18:00', 'tekst', 'lexuar').
+mesazhi(9, 3, 6, 'Une vij', '2026-11-05 18:10', 'tekst', 'lexuar').
+mesazhi(10, 4, 6, 'Darka ne ora 8', '2026-11-06 12:00', 'tekst', 'lexuar').
+mesazhi(11, 5, 1, 'A takohemi neser?', '2026-11-07 09:00', 'tekst', 'lexuar').
+mesazhi(12, 5, 2, 'Po, ne ora 12', '2026-11-07 09:30', 'tekst', 'derguar').
+mesazhi(13, 6, 3, 'Te dergova fotot', '2026-11-08 16:00', 'imazh', 'lexuar').
+mesazhi(14, 9, 9, 'Detyra per te enjten', '2026-11-10 11:00', 'dokument', 'lexuar').
+mesazhi(15, 9, 1, 'Faleminderit!', '2026-11-10 11:15', 'tekst', 'derguar').
+mesazhi(16, 7, 5, 'Ku je?', '2026-11-12 20:00', 'tekst', 'derguar').
+
+% Reagimi(RID, MID, UID, Emoji, Koha_Reagimit)
+reagimi(1, 1, 2, 'Zemer', '2026-11-01 10:02').
+reagimi(2, 1, 3, 'Zemer', '2026-11-01 10:03').
+reagimi(3, 1, 5, 'Pelqim', '2026-11-01 10:04').
+reagimi(4, 2, 1, 'Pelqim', '2026-11-01 10:06').
+reagimi(5, 5, 4, 'Zemer', '2026-11-02 14:05').
+reagimi(6, 6, 8, 'Pelqim', '2026-11-02 14:20').
+reagimi(7, 8, 6, 'Qeshje', '2026-11-05 18:05').
+reagimi(8, 10, 7, 'Zemer', '2026-11-06 12:10').
+reagimi(9, 13, 4, 'Pelqim', '2026-11-08 16:10').
+reagimi(10, 14, 10, 'Qeshje', '2026-11-10 11:05').
+reagimi(11, 1, 7, 'Zemer', '2026-11-01 10:08').
+
+% Bashkengjitja(BID, MID, Emri_File, URL, Tipi, Madhesia, Koha_Dergimit)
+bashkengjitja(1, 3, 'diagrami_er.png', '/uploads/diagrami_er.png', 'png', 420, '2026-11-01 10:10').
+bashkengjitja(2, 3, 'skema.png', '/uploads/skema.png', 'png', 380, '2026-11-01 10:10').
+bashkengjitja(3, 6, 'specifikimi.pdf', '/uploads/specifikimi.pdf', 'pdf', 1250, '2026-11-02 14:15').
+bashkengjitja(4, 6, 'shenime.docx', '/uploads/shenime.docx', 'docx', 230, '2026-11-02 14:15').
+bashkengjitja(5, 6, 'template.xlsx', '/uploads/template.xlsx', 'xlsx', 95, '2026-11-02 14:15').
+bashkengjitja(6, 13, 'foto1.jpg', '/uploads/foto1.jpg', 'jpg', 850, '2026-11-08 16:00').
+bashkengjitja(7, 13, 'foto2.jpg', '/uploads/foto2.jpg', 'jpg', 910, '2026-11-08 16:00').
+bashkengjitja(8, 13, 'foto3.jpg', '/uploads/foto3.jpg', 'jpg', 760, '2026-11-08 16:00').
+bashkengjitja(9, 14, 'detyra.pdf', '/uploads/detyra.pdf', 'pdf', 540, '2026-11-10 11:00').
+bashkengjitja(10, 14, 'ushtrimet.pdf', '/uploads/ushtrimet.pdf', 'pdf', 610, '2026-11-10 11:00').
+
+% Leximi_Mesazhit(MID, UID, Koha_Leximit)
+leximi_mesazhit(1, 2, '2026-11-01 10:01').
+leximi_mesazhit(1, 3, '2026-11-01 10:02').
+leximi_mesazhit(1, 5, '2026-11-01 10:04').
+leximi_mesazhit(2, 1, '2026-11-01 10:06').
+leximi_mesazhit(3, 1, '2026-11-01 10:12').
+leximi_mesazhit(4, 1, '2026-11-01 10:21').
+leximi_mesazhit(5, 3, '2026-11-02 14:01').
+leximi_mesazhit(6, 1, '2026-11-02 14:16').
+leximi_mesazhit(8, 6, '2026-11-05 18:02').
+leximi_mesazhit(11, 2, '2026-11-07 09:10').
+leximi_mesazhit(13, 4, '2026-11-08 16:05').
+leximi_mesazhit(14, 1, '2026-11-10 11:02').
+
+% Rregullat per pyetesoret Q1-Q6
+
+% Q1: Username-t e anetareve te bisedes 'Projekti DB'
+q1(Username) :-
+    biseda(CID, 'Projekti DB', _, _, _),
+    anetari_bisedes(CID, UID, _, _, _),
+    perdoruesi(UID, _, _, Username, _, _, _, _).
+
+% Q2: Mesazhet e derguara nga 'ana' ne biseda te tipit grup
+q2(MID, Permbajtja, Koha) :-
+    perdoruesi(UID, _, _, 'ana', _, _, _, _),
+    mesazhi(MID, CID, UID, Permbajtja, Koha, _, _),
+    biseda(CID, _, 'grup', _, _).
+
+% Q3: Bisedat dhe krijuesit qe kane se paku nje anetar nga Prishtina
+q3(CID, Titulli, Krijuesi) :-
+    perdoruesi(UID, _, _, _, _, _, 'Prishtina', _),
+    anetari_bisedes(CID, UID, _, _, _),
+    biseda(CID, Titulli, _, _, UID_K),
+    perdoruesi(UID_K, _, _, Krijuesi, _, _, _, _).
+
+% Q4: Anetaret e nje bisede qe nuk kane derguar mesazh ne ate bisede
+ka_derguar(CID, UID) :-
+    mesazhi(_, CID, UID, _, _, _, _).
+
+q4(CID, UID, Username) :-
+    anetari_bisedes(CID, UID, _, _, _),
+    not(ka_derguar(CID, UID)),
+    perdoruesi(UID, _, _, Username, _, _, _, _).
+
+% Q5: Mesazhet me reagimin 'Zemer' nga me shume se nje perdorues
+q5(MID, Permbajtja) :-
+    reagimi(_, MID, U1, 'Zemer', _),
+    reagimi(_, MID, U2, 'Zemer', _),
+    U1 \= U2,
+    mesazhi(MID, _, _, Permbajtja, _, _, _).
+
+% Q6: Perdoruesit qe kane derguar mesazh ne 'Projekti DB' ose kane reaguar me 'Pelqim'
+q6(UID, Username) :-
+    biseda(CID, 'Projekti DB', _, _, _),
+    mesazhi(_, CID, UID, _, _, _, _),
+    perdoruesi(UID, _, _, Username, _, _, _, _).
+
+q6(UID, Username) :-
+    reagimi(_, _, UID, 'Pelqim', _),
+    perdoruesi(UID, _, _, Username, _, _, _, _).
